@@ -124,7 +124,7 @@ app.use((err, _req, res, _next) => {
   res.status(500).json({ error: "Internal server error" });
 });
 
-const port = Number(process.env.PORT) || 4000;
+const port = Number(process.env.PORT) || 3000;
 app.listen(port, () => {
   console.log(`OTP service listening on :${port}`);
 });
